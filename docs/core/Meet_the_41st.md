@@ -5,6 +5,8 @@
 **Affiliation:** Independent Researcher, Ontology Lab  
 **Year:** 2026  
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968997.svg)](https://doi.org/10.5281/zenodo.24968997)
+
 ## Overview
 This working paper introduces **Symmetricity** as a candidate for the forty-first position in the catalogue of Superreality's properties. Defined as a second-order, dispositional property, Symmetricity is the capacity of a structure, pattern, or rule of transition to preserve its core under a closed class of nontrivial transformations meaningful in a given ontological regime. The paper rigorously distinguishes this capacity from adjacent properties (such as Morphicity, Inversibility, and Interfaceness) through seventeen uniqueness tests, identifying an irreducible remainder of two structural types: total equivalence (homogeneity, descriptive redundancy) and partial equivalence of order higher than two.
 
