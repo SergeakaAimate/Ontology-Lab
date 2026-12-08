@@ -1,6 +1,6 @@
 # Ontology-Lab: Complete Paper List
 
-*Updated 28.11.2026*
+*Updated 08.12.2026*
 
 ---
 
@@ -38,6 +38,7 @@
 30. [Meet the 39th Property: Inversibility](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Meet-the-39th-Property-Inversibility.pdf) – proposing "Inversibility" as a new fundamental invariant: the capacity of any structure within a ChOR to reverse its orientation, hierarchy, or order while preserving ontological identity.
 31. [The Phenomenon of the World ⇒ A Redefinition of Space](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Redefinition_of_Space_Working_Paper_v1.pdf) – inverts the traditional "container model" of space. It distinguishes between space-as-topology and space-for-an-observer, introduces the concept of the "placeholder" as an effect of occupancy, and provides a five-step operational protocol for analyzing localization.
 32. [Meet the 40th: Morphicity](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Meet_the_40th.pdf) – introducing "Morphicity" as the 40th property of Superreality, defined as a second-order ontological property measuring an entity's structural openness to isomorphism and translation across regimes.
+33. [Meet the 41st: Symmetricity](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Meet_the_41st.pdf) – proposing "Symmetricity" as the 41st property of Superreality, defined as the capacity of a structure or rule to preserve its core under a closed class of admissible transformations.
 ---
 
 ## **ESSAYS**
