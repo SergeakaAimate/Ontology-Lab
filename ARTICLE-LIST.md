@@ -1,6 +1,6 @@
 # Ontology-Lab: Complete Paper List
 
-*Updated 22.12.2026*
+*Updated 23.12.2026*
 
 ---
 
@@ -121,7 +121,7 @@ main/docs/essays/Universe-in-a-Box.pdf
 75. [Symmetricity in Superreality: What Does Not Count as Change?](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/Symmetricity_in_Superreality.pdf) – operationalizes this across two orders, rigorously demarcates it from Morphicity and Inversibility via seventeen uniqueness tests, and identifies an irreducible remainder of total and partial equivalence, reframing AI phenomena like weight-space redundancy and hallucination through this ontological lens.
 76. [The Twilight of What Is Coming: "The World Seems Simple"](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/World_Seems_Simple.pdf) – analyzes the structural blindness that causes scientific programs to perceive the world as simple. It distinguishes weak complexity (removable ignorance) from strong complexity (irreducible kinds of determinacy).
 77. [Simple/Complex: The White Haze of Cognition](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/Simple_Complex_White_Haze_of_Cognition.pdf) – diagnosing the "white haze" of modern cognition, where the overwhelming success of local models creates an accumulated momentum that blinds research to the remainder of reality.
-
+78. [Simple as a Circle?](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/Simple_as_a_Circle.pdf) – examining the circle and the square as singular points in a multidimensional space of forms, proposing a structural heuristic programme that links the ring packing model, "magic numbers," and the discrete-continuous dichotomy through selection rules, critical thresholds, and the spectrum of self-similarity.
 
 ---
 
