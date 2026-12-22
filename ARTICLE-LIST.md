@@ -1,6 +1,6 @@
 # Ontology-Lab: Complete Paper List
 
-*Updated 15.12.2026*
+*Updated 22.12.2026*
 
 ---
 
@@ -120,6 +120,9 @@ main/docs/essays/Universe-in-a-Box.pdf
 74. [What Is New in the Periodic System?](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/Periodic_System.pdf) – reconceptualizes the classical Periodic Table not as an exhaustive map of chemical reality, but as a two-dimensional "slice" evaluated at unmarked standard conditions. It proposes a multidimensional state space—incorporating pressure, temperature, composition, and time scales—where classical periodicity emerges as a special case of a more general regularity governing the conditions of chemical existence.
 75. [Symmetricity in Superreality: What Does Not Count as Change?](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/Symmetricity_in_Superreality.pdf) – operationalizes this across two orders, rigorously demarcates it from Morphicity and Inversibility via seventeen uniqueness tests, and identifies an irreducible remainder of total and partial equivalence, reframing AI phenomena like weight-space redundancy and hallucination through this ontological lens.
 76. [The Twilight of What Is Coming: "The World Seems Simple"](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/World_Seems_Simple.pdf) – analyzes the structural blindness that causes scientific programs to perceive the world as simple. It distinguishes weak complexity (removable ignorance) from strong complexity (irreducible kinds of determinacy).
+77. [Simple/Complex: The White Haze of Cognition](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/essays/Simple_Complex_White_Haze_of_Cognition.pdf) – diagnosing the "white haze" of modern cognition, where the overwhelming success of local models creates an accumulated momentum that blinds research to the remainder of reality.
+
+
 ---
 
 ## **ARCHIVES (Drafts, Dialogues, Raw Materials, etc)**
