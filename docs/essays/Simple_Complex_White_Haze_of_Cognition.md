@@ -5,6 +5,8 @@
 **Affiliation:** Independent Researcher, Ontology Lab  
 **Year:** 2026  
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25537087.svg)](https://doi.org/10.5281/zenodo.25537087)
+
 ## Overview
 This working paper analyzes the pervasive intellectual situation in which the world is perceived as fundamentally simple due to the overwhelming success of local models (e.g., the Standard Model, classical mechanics, or current AI paradigms). It argues that this success creates a structural "accumulated momentum" that blinds research programs to the "remainder" of reality. The paper rigorously distinguishes between *weak complexity* (an insufficiency of our description, removable by analysis) and *strong complexity* (a fundamental mode of being where determinacy exists in irreducible kinds and orders). By examining the mechanics of epistemic blindness—both kinetic (from speed) and static (from immobility)—the paper demonstrates that the remainder is not a small quantitative gap, but a distinction of type. It proposes concrete methodological techniques for restoring perspective, distinguishing limits of means from limits of arrangement, and recognizing when a framework is merely absorbing anomalies rather than investigating them.
 
