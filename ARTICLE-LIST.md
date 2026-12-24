@@ -1,6 +1,6 @@
 # Ontology-Lab: Complete Paper List
 
-*Updated 23.12.2026*
+*Updated 24.12.2026*
 
 ---
 
@@ -39,6 +39,7 @@
 31. [The Phenomenon of the World ⇒ A Redefinition of Space](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Redefinition_of_Space_Working_Paper_v1.pdf) – inverts the traditional "container model" of space. It distinguishes between space-as-topology and space-for-an-observer, introduces the concept of the "placeholder" as an effect of occupancy, and provides a five-step operational protocol for analyzing localization.
 32. [Meet the 40th: Morphicity](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Meet_the_40th.pdf) – introducing "Morphicity" as the 40th property of Superreality, defined as a second-order ontological property measuring an entity's structural openness to isomorphism and translation across regimes.
 33. [Meet the 41st: Symmetricity](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Meet_the_41st.pdf) – proposing "Symmetricity" as the 41st property of Superreality, defined as the capacity of a structure or rule to preserve its core under a closed class of admissible transformations.
+34. [Property Candidate Testing Protocol](https://github.com/SergeakaAimate/Ontology-Lab/blob/main/docs/core/Property_Candidate_Testing_Protocol.pdf) – A methodological instrument establishing a rigorous four-stage evaluation framework to validate new ontological property candidates, ensuring they represent irreducible capacities.
 ---
 
 ## **ESSAYS**
